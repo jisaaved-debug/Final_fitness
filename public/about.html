@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+
+  <title>About | Fitness Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- AOS Library -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="fitness.html">Fitness Tracker</a>
+  </nav>
+
+  <div class="container">
+
+    <!-- HERO SECTION -->
+    <section class="hero" data-aos="fade-down">
+      <h1>About Fitness Tracker</h1>
+
+      <p>
+        Fitness Tracker is a web application designed to help users
+        improve their health and wellness by tracking workouts,
+        calories burned, and nutrition information.
+      </p>
+    </section>
+
+    <!-- ABOUT CARD -->
+    <section class="card" data-aos="fade-up">
+      <h2>🏋️ Workout Tracking</h2>
+
+      <p>
+        Users can log workouts including:
+      </p>
+
+      <ul>
+        <li>Running</li>
+        <li>Weight Lifting</li>
+        <li>Yoga</li>
+        <li>Cycling</li>
+        <li>Cardio Exercises</li>
+      </ul>
+
+      <p>
+        The application stores workout information in a Supabase
+        database and displays progress visually using charts.
+      </p>
+    </section>
+
+    <!-- HEALTHY FOOD CARD -->
+    <section class="card" data-aos="fade-right">
+      <h2>🥗 Healthy Nutrition</h2>
+
+      <p>
+        Healthy eating is an important part of fitness and wellness.
+        This application includes nutrition information from the
+        Open Food Facts API to help users learn more about foods.
+      </p>
+
+      <h3>Healthy Food Examples:</h3>
+
+      <ul>
+        <li>Fresh Fruits</li>
+        <li>Vegetables</li>
+        <li>Lean Protein</li>
+        <li>Whole Grains</li>
+        <li>Healthy Fats</li>
+      </ul>
+
+      <p>
+        Users can view calories, protein, carbohydrates,
+        and other nutritional information directly in the app.
+      </p>
+    </section>
+
+    <!-- BENEFITS CARD -->
+    <section class="card" data-aos="zoom-in">
+      <h2> Benefits of Staying Active</h2>
+
+      <ul>
+        <li>Improves heart health</li>
+        <li>Increases energy levels</li>
+        <li>Supports mental wellness</li>
+        <li>Helps maintain healthy weight</li>
+        <li>Builds strength and endurance</li>
+      </ul>
+    </section>
+
+    <!-- TECHNOLOGY CARD -->
+    <section class="card" data-aos="fade-left">
+      <h2>💻 Technologies Used</h2>
+
+      <ul>
+        <li>Node.js</li>
+        <li>Express.js</li>
+        <li>Supabase Database</li>
+        <li>Chart.js</li>
+        <li>AOS Animation Library</li>
+        <li>Open Food Facts API</li>
+      </ul>
+    </section>
+
+  </div>
+
+  <!-- AOS SCRIPT -->
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+  <script>
+    AOS.init();
+  </script>
+
+</body>
+</html>

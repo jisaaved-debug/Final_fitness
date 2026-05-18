@@ -1,0 +1,22 @@
+{
+  "name": "project.inst377",
+  "version": "1.0.0",
+  "description": "Foodesi Fitness & Nutrition Tracker is a web application that helps users track workouts, monitor calories burned, and search food product information in one platform.",
+  "license": "ISC",
+  "author": "Jisleni Saavedera Cordon",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.105.4",
+    "body-parser": "^2.2.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "node-fetch": "^2.7.0",
+    "nodemon": "^3.1.14"
+  }
+}

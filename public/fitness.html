@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Fitness Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js (Library #1) -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  <!-- AOS (Library #2) -->
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css"/>
+
+</head>
+
+<body>
+
+<nav>
+  <a href="index.html">Home</a>
+  <a href="about.html">About</a>
+  <a href="fitness.html">Fitness Tracker</a>
+</nav>
+
+<div class="container">
+
+  <!-- HERO -->
+  <section class="hero" data-aos="zoom-in">
+    <h1>🏋️ Workout Dashboard</h1>
+    <p>Track workouts, calories, and nutrition with AI-powered tools.</p>
+  </section>
+
+  <!-- FORM -->
+  <section class="card" data-aos="fade-up">
+    <h2>Add Workout</h2>
+
+    <form id="workoutForm">
+      <input id="workout_type" placeholder="Workout Type" required>
+      <input id="date" type="date" required>
+      <input id="start" type="time" required>
+      <input id="end" type="time" required>
+      <input id="calories" type="number" placeholder="Calories Burned" required>
+      <button type="submit">Add Workout</button>
+    </form>
+  </section>
+
+  <!-- WORKOUT LIST -->
+  <section class="card" data-aos="fade-right">
+    <h2>Workout History</h2>
+    <div id="workoutList"></div>
+  </section>
+
+  <!-- CHART -->
+  <section class="card" data-aos="flip-left">
+    <h2>Progress Chart</h2>
+    <canvas id="chart"></canvas>
+  </section>
+
+  <!-- 🍝 MEALDB SECTION (NEW) -->
+  <section class="card" data-aos="fade-up">
+    <h2>🍝 Find a Meal</h2>
+
+    <input id="mealInput" placeholder="Enter meal (e.g. chicken, pasta)">
+    <button id="mealBtn" type="button">Search Meal</button>
+
+    <div id="mealBox"></div>
+  </section>
+
+  <!-- 🍕 FOODISH SECTION (NEW) -->
+  <section class="card" data-aos="fade-up">
+    <h2>🍕 Random Food Image</h2>
+
+    <button id="foodBtn" type="button">Get Food Image</button>
+
+    <div id="foodData"></div>
+  </section>
+
+</div>
+
+<script src="script.js"></script>
+
+<!-- AOS -->
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init();</script>
+
+</body>
+</html>
